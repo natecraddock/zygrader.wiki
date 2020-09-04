@@ -1,7 +1,8 @@
-We use zygrader for a couple of reasons:
+We use zygrader for several reasons:
 * It is much more efficient than using the zyBooks interface for grading. Especially when grading multi-file or multi-part assignments.
 * It ensures that student submissions are "locked" when in the grading process. This prevents double-grading.
 * We can download all student submissions to a single place for analysis.
+* Enforcing due dates by rejecting submissions after a certain time.
 
 Some of these features require us to access a shared database of information. Rather than setup a server, we require all users to be connected to a CS Lab machine, either physically or remotely.
 
@@ -29,3 +30,12 @@ If you have setup an alias, then you can replace `python -m zygrader` with `zygr
 
 # Zygrader
 The first time you open zygrader, it will ask you for your zybooks email and password. You are welcome to save this (to your account and encrypted) if you want, or you can be prompted for your password each time you start zygrader.
+
+## Preferences
+From the main menu, use the arrow keys + enter to enter the `Preferences` submenu. There are a few important settings to change. Zygrader lets us view the student's code so we can ensure they followed the special requirements. There are 8 editors to choose from. Pluma, Atom, Gedit, and VSCode are only available if you are working on a physical lab machine. If you are connecting over SSH you must use Vim, Emacs, Nano, or Less to view the student's code. Nano is probably the easier one to learn, but cool people use Vim or emacs ;)
+
+If you are working on a lab machine, you may prefer to view `diffs` in a browser window. There is a setting for that as well.
+
+Also, there is a super important Christmas theme!
+
+
