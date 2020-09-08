@@ -23,10 +23,10 @@ Visit the [Readme](https://github.com/natecraddock/zygrader#installation) to vie
 After setup, you need to point zygrader to our shared database. This only needs to be done once.
 
 ```
-python -m zygrader --set-data-dir /users/groups/cs142ta/tools/zygrader/zygrader_data/
+python3 -m zygrader --set-data-dir /users/groups/cs142ta/tools/zygrader/zygrader_data/
 ```
 
-If you have setup an alias, then you can replace `python -m zygrader` with `zygrader`.
+If you have setup an alias, then you can replace `python3 -m zygrader` with `zygrader`.
 
 # Zygrader
 The first time you open zygrader, it will ask you for your zybooks email and password. You are welcome to save this (to your account and encrypted) if you want, or you can be prompted for your password each time you start zygrader.
